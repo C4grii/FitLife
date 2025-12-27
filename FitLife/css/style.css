@@ -1,0 +1,716 @@
+*{
+
+margin: 0;
+
+padding: 0;
+
+box-sizing: border-box;
+
+}
+
+html, body{
+
+height: 100%;
+
+margin: 0;
+
+}
+
+body{
+
+display: flex;
+
+flex-direction: column;
+
+background-color: #fefefe;
+
+font-family: "Montserrat", sans-serif;
+  
+font-optical-sizing: auto;
+  
+font-weight: 500;
+  
+font-style: normal;
+
+}
+
+.logo{
+
+font-family: "Poppins", sans-serif;
+  
+color: #00a86b;
+
+font-weight: 400;
+  
+font-style: italic;
+
+}
+
+.navigation{
+
+display: flex;
+
+margin: 0;
+
+padding: 6px 0;
+
+background-color: #191a1f;
+
+}
+
+.link{
+
+list-style-type: none;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+padding: 0;
+
+margin: 0;
+
+width: 100%;
+
+}
+
+.link a{
+
+text-decoration: none;
+
+font-size: 17px;
+
+color: #00a86b;
+
+}
+
+.link a:hover{
+
+color: #f9f9f1;
+
+transition: 0.4s;
+
+margin-right: 4px;
+
+background-color: #39e75f;
+
+border-radius: 5px;
+
+}
+
+
+.linl, .link li, .link a {
+
+padding: 10px 5px;
+
+}
+
+.hamburgermenu{
+
+display: none;
+
+background: none;
+
+border: none;
+
+cursor: pointer;
+
+padding: 10px;
+
+z-index: 1000;
+
+position: absolute;
+
+right: 20px;
+
+top: 50%;
+
+transform: translateY(-50%);
+
+}
+
+.hamburgermenu span{
+
+display: block;
+
+width: 25px;
+
+height: 3px;
+
+margin: 5px 0;
+
+background-color: #00a86b;
+
+transition: 0.4s;
+
+}
+
+.navigation{
+
+position: relative;
+
+justify-content: space-between;
+
+}
+
+@media (max-width: 720px) {
+
+.hamburgermenu{
+
+display: block;
+
+}
+
+.link{
+
+display: none;
+
+flex-direction: column;
+
+width: 100%;
+
+position: absolute;
+
+top: 50px;
+
+left: 0;
+
+background-color: #191a1f;
+
+z-index: 999;
+
+text-align: center;
+
+border-top: 1px solid #00a86b;
+
+}
+
+.link li{
+
+padding: 10px 0;
+
+width: 100%;
+
+}
+
+.link.active{
+
+display: flex;
+
+}
+
+}
+
+.welcome{
+
+background-color: #f0ebeb;
+
+max-width: 480px;
+
+width: 90%;
+
+color: #00a86b;
+
+text-align: center;
+
+justify-content: center;
+
+align-items: center;
+
+border-radius: 6px;
+
+padding: 15px 0;
+
+margin: auto ;
+
+margin-top: 25px;
+
+box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.4);
+
+}
+
+.message{
+
+font-size: 1rem;    
+
+margin-top: 15px;
+
+}
+
+.site-wrapper{
+
+flex-grow: 1;
+
+}
+
+.site-footer{
+
+color: #00a86b;
+
+background-color: #191a1f;
+
+padding: 10px 0;
+
+text-align: center;
+
+align-items: center;
+
+flex-shrink: 0;
+
+}
+
+.health-advise{
+
+background-color: #f0ebeb;
+
+max-width: 540px;
+
+width: 90%;
+
+color: #00a86b;
+
+margin: auto;
+
+margin-top: 45px;
+
+text-align: center;
+
+align-items: center;
+
+justify-content: center;
+
+border-radius: 6px;
+
+padding: 15px 0;
+
+box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.4);
+
+}
+
+.healthier{
+
+font-size: 15px;    
+
+margin-top: 10px;
+
+}
+
+hr{
+
+margin-top: 5px;    
+
+width: 100%;
+
+}
+
+.advises li {
+
+padding: 6px 0;
+
+font-size: 1rem;
+
+text-align: left;
+
+}
+
+.advises{
+
+padding-left: 20px;
+
+text-align: left;
+
+font-weight: bold;
+
+width: auto;
+
+margin: 15px auto;
+
+}
+
+.exercise-advise{
+
+background-color: #f0ebeb;
+
+font-weight: bold;
+
+max-width: 540px;
+
+width: 90%;
+
+color: #00a86b;
+
+margin: auto;
+
+margin-top: 40px;
+
+text-align: center;
+
+align-items: center;
+
+justify-content: center;
+
+border-radius: 6px;
+
+padding: 15px 0;
+
+box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.4);
+
+}
+
+.exercise{
+
+margin-top: 10px;
+
+}
+
+.pushup, .stretching, .planck{
+
+text-align: left;
+
+}
+
+.exercise-cards-container{
+
+display: flex;
+
+flex-wrap: wrap;
+
+justify-content: center;
+
+gap: 20px;
+
+max-width: 1000px;
+
+width: 95%;
+
+margin: 40px auto;
+
+}
+
+.exercise-card{
+
+width: 300px;
+
+min-width: 280px;
+
+flex-grow: 1;
+
+background-color: #f0ebeb;
+
+color: #191a1f;
+
+border-radius: 8px;
+
+padding: 15px;
+
+box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.4);
+
+margin-bottom: 20px;
+
+}
+
+.exercise-card, .exercise-1, .exercise-2, .exercise-3{
+
+color: #00a86b;
+
+}
+
+.about-us{
+
+align-items: center;
+
+text-align: center;
+
+margin: 0 auto;
+
+color: #00a86b;
+
+max-width: 800px;
+
+flex-grow: 1;
+
+background-color: #f0ebeb;
+
+border-radius: 8px;
+
+padding: 10px;
+
+box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.4);
+
+}
+
+.about-health{
+
+font-size: 17px;
+
+margin-top: 10px;
+
+}
+
+.contact-us{
+
+text-align: center;
+
+margin: 0 auto;
+
+margin-top: 15px;
+
+color: #00a86b;
+
+max-width: 800px;
+
+flex-grow: 1;
+
+background-color: #f0ebeb;
+
+border-radius: 8px;
+
+padding: 20px;
+
+box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.4);
+
+}
+
+.contact-p{
+
+font-size: 17px;
+
+margin-top: 10px;
+
+}
+
+.contact-p2{
+
+font-size: 17px;
+
+margin-top: 4px;
+
+}
+
+iframe{
+
+margin-top: 5px;
+
+}
+
+.card-img{
+
+width: 100%;        
+    
+max-width: 100%;    
+
+height: auto;       
+    
+border-radius: 8px; 
+    
+margin: 15px 0;     
+    
+display: block;     
+
+}
+
+.input-group{
+
+display: flex;
+
+gap: 15px;
+
+margin-bottom: 10px;
+
+}
+
+.fitlife-form input, 
+.fitlife-form textarea {
+
+width: 100%;
+    
+margin-top: 5px;
+
+padding: 12px;
+    
+border: 1px solid #ccc;
+    
+border-radius: 5px;
+    
+font-family: inherit;
+    
+box-sizing: border-box; 
+
+}
+
+.subject-input {
+    
+margin-bottom: 15px;
+
+}
+
+.fitlife-form textarea {
+    
+margin-bottom: 20px;
+    
+resize: vertical; 
+
+}
+
+.send-button {
+    
+background-color: #191a1f; 
+    
+color: #00a86b;
+    
+padding: 12px 30px;
+    
+border: none;
+    
+border-radius: 4px; 
+
+cursor: pointer;
+    
+font-weight: bold;
+    
+transition: 0.3s;
+
+}
+
+.send-button:hover {
+    
+background-color: #39e75f;
+
+color: #f0ebeb;
+
+}
+
+@media (max-width: 600px) {
+    
+.input-group {
+        
+flex-direction: column;
+    
+}
+
+}
+
+/* Plan Sayfası Genel Düzen */
+.plan-container {
+    
+padding: 50px 20px;
+    
+max-width: 1100px;
+    
+margin: 0 auto;
+
+}
+
+.plan-title {
+    
+text-align: center;
+    
+margin-bottom: 40px;
+    
+font-family: 'Montserrat', sans-serif;
+    
+color: #00a86b;
+}
+
+
+/* Grid Yapısı */
+.workout-grid {
+    
+display: flex;
+    
+justify-content: space-between;
+    
+gap: 20px;
+    
+flex-wrap: wrap; /* Mobilde alt alta geçmesini sağlar */
+}
+
+/* Kart Tasarımı */
+.plan-card {
+    
+background-color: #f0ebeb;
+    
+border-radius: 15px;
+    
+box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.4);
+    
+flex: 1; /* Kartların eşit büyümesini sağlar */
+    
+min-width: 280px; /* Mobilde çok daralmasını engeller */
+    
+overflow: hidden;
+    
+}
+
+/* Kart Başlıkları Renkleri */
+.card-header {
+    
+padding: 20px;
+    
+text-align: center;
+    
+color: #00a86b;
+
+}
+
+/* Gün Listesi */
+.days-list {
+    
+list-style: none;
+    
+padding: 20px;
+
+}
+
+.days-list li {
+    
+padding: 12px 0;
+    
+border-bottom: 1px solid #eee;
+    
+color: #191a1f;
+
+font-size: 14px;
+    
+display: flex;
+    
+justify-content: space-between;
+
+}
+
+.days-list li:last-child {
+    
+border-bottom: none;
+
+}
+
+.days-list li span {
+    
+font-weight: bold;
+    
+color: #00a86b;
+
+}
+
+
+@media (max-width: 768px) {
+    
+.workout-grid {
+        
+flex-direction: column;
+        
+align-items: center;
+    
+}
+    
+.plan-card {
+        
+width: 100%;
+        
+max-width: 400px;
+    
+}
+
+}
